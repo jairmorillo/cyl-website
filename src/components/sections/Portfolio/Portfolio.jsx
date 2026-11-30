@@ -42,6 +42,14 @@ const projects = [
     description: 'Landing page de alto rendimiento diseñada para la presentación del ecosistema My Steps, captando clínicas, médicos y pacientes.',
     image: '/projects/my-steps-landing.png',
     url: 'https://mysteps-app.com/'
+  },
+  {
+    title: 'Iglesia Comunidad de Fe Nuevo Amanecer',
+    category: 'Portal Institucional / Comunidad',
+    metric: 'Presencia Digital Integral',
+    description: 'Plataforma web institucional con horarios y enlaces directos a reuniones en vivo vía Google Meet, catálogo de ministerios, mapa interactivo y formulario de peticiones de oración.',
+    image: '/projects/icfna.com.png',
+    url: 'https://icfna.com/'
   }
 ];
 
