@@ -1,0 +1,32 @@
+[
+  {
+    "id": "rev-01",
+    "author": "Isis Trejo",
+    "initials": "IT",
+    "badgeColor": "#001f3f",
+    "rating": 5,
+    "date": "Diciembre 2026",
+    "source": "Google Reviews",
+    "comment": "Mi experiencia con Jair fue excepcional. Super amable, paciente, atento a cada detalle, y entendió perfectamente lo que buscaba para mí proyecto. Lo recomiendo con los ojos cerrados. 100/10"
+  },
+  {
+    "id": "rev-02",
+    "author": "Karina Rios",
+    "initials": "KR",
+    "badgeColor": "#1a73e8",
+    "rating": 5,
+    "date": "Septiembre 2026",
+    "source": "Google Reviews",
+    "comment": "Excelente profesional, y ser humano, cubrio todas mis expectativas"
+  },
+  {
+    "id": "rev-03",
+    "author": "Eduardo Leon",
+    "initials": "EL",
+    "badgeColor": "#1e8e3e",
+    "rating": 5,
+    "date": "Septiembre 2026",
+    "source": "Google Reviews",
+    "comment": "Excelente servicio y profesionalismo, responsables, sobrepasó nuestras expectativas"
+  }
+]

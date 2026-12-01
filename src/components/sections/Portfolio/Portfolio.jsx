@@ -2,8 +2,6 @@ import React from 'react';
 import ParticlesBackground from '../../ui/ParticlesBackground/ParticlesBackground';
 import styles from './Portfolio.module.css';
 
-const GOOGLE_REVIEWS_URL = 'https://g.page/r/CSH6OqFf1tDoEBM/review';
-
 const projects = [
   {
     title: 'Florida Quality Roof Solution',
@@ -87,15 +85,6 @@ const Portfolio = () => {
               </div>
             </div>
           ))}
-        </div>
-
-        <div className={`${styles.reviewsBar} reveal-up`}>
-          <p>¿Ya trabajaste con Cordero y León, C.A.? Consulta nuestras opiniones o deja tu reseña verificada en Google.</p>
-          <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noopener noreferrer" className={styles.reviewsLink}>
-            <span className="material-symbols-outlined">reviews</span>
-            Ver o dejar reseña en Google
-            <span className="material-symbols-outlined">open_in_new</span>
-          </a>
         </div>
       </div>
     </section>
