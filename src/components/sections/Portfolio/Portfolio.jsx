@@ -2,7 +2,7 @@ import React from 'react';
 import ParticlesBackground from '../../ui/ParticlesBackground/ParticlesBackground';
 import styles from './Portfolio.module.css';
 
-const GOOGLE_REVIEWS_URL = 'https://www.google.com/search?q=opiniones+de+cordero+y+leon%2C+c.a+&hl=es-VE';
+const GOOGLE_REVIEWS_URL = 'https://g.page/r/CSH6OqFf1tDoEBM/review';
 
 const projects = [
   {

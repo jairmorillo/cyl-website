@@ -4,7 +4,7 @@ import styles from './Footer.module.css';
 
 const INSTAGRAM_URL = 'https://www.instagram.com/cyl.latam/';
 const FACEBOOK_URL = 'https://www.facebook.com/profile.php?id=61586724488161';
-const GOOGLE_REVIEWS_URL = 'https://www.google.com/search?q=opiniones+de+cordero+y+leon%2C+c.a+&hl=es-VE';
+const GOOGLE_REVIEWS_URL = 'https://g.page/r/CSH6OqFf1tDoEBM/review';
 
 const Footer = () => {
   return (

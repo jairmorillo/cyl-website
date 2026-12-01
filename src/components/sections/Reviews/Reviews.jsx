@@ -181,7 +181,7 @@ const Reviews = () => {
 
         <div className={`${styles.ctaWrapper} reveal-up`}>
           <a
-            href="https://www.google.com/search?q=opiniones+de+cordero+y+leon%2C+c.a+&hl=es-VE"
+            href="https://g.page/r/CSH6OqFf1tDoEBM/review"
             target="_blank"
             rel="noopener noreferrer"
             className={styles.googleCtaBtn}
