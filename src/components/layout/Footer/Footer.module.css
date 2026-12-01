@@ -51,6 +51,44 @@
   font-size: 14px;
 }
 
+.socialGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.socialIcons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.socialBtn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.85);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.25s, color 0.25s, border-color 0.25s, transform 0.2s;
+}
+
+.socialBtn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.socialBtn:hover {
+  background-color: var(--color-white);
+  color: var(--color-primary);
+  border-color: var(--color-white);
+  transform: translateY(-2px);
+}
+
 .copyright {
   color: rgba(255, 255, 255, 0.4);
   text-align: right;
@@ -61,6 +99,10 @@
     flex-direction: column;
     text-align: center;
     padding: 32px 20px;
+  }
+
+  .socialGroup {
+    align-items: center;
   }
   
   .copyright {

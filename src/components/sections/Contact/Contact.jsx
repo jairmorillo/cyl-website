@@ -8,7 +8,7 @@ const OFFICIAL_EMAIL = 'cyl.latams@gmail.com';
 const SERVICE_OPTIONS = [
   'Automatización e integraciones (CRM, APIs)',
   'Desarrollo web o aplicación a medida',
-  'IA aplicada con criterio (Gemini, validación, chat)',
+  'IA aplicada con criterio (validación, asistentes, flujos)',
   'Diagnóstico tecnológico (¿qué necesito realmente?)',
   'Otro requerimiento',
 ];
@@ -297,7 +297,7 @@ const Contact = () => {
                 disabled={status === 'submitting'}
                 className={styles.submitBtn}
               >
-                {status === 'submitting' ? 'Enviando solicitud...' : 'Enviar solicitud formal por correo'}
+                {status === 'submitting' ? 'Enviando...' : 'Enviar'}
                 <span className="material-symbols-outlined">send</span>
               </Button>
             </form>

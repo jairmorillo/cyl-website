@@ -9,20 +9,21 @@ export const INITIAL_OPTIONS = [
 
 export const PREDEFINED_ANSWERS = {
   services: `Ofrecemos soluciones prácticas de tecnología e ingeniería para empresas:
-• **Automatización e Integraciones:** Conexión entre sitio web, CRM (GoHighLevel, Zoho), CompanyCam, APIs y correo.
+• **Automatización e Integraciones:** Conexión entre sitio web, CRM, plataformas operativas, APIs y correo.
 • **Desarrollo Web y Aplicaciones:** Sitios corporativos, portales a medida y aplicaciones interactivas.
-• **IA Aplicada con Criterio:** Validación inteligente de imágenes/documentos con Gemini, asistentes virtuales y flujos generativos.
+• **IA Aplicada con Criterio:** Validación inteligente de imágenes/documentos con IA, asistentes virtuales y flujos generativos.
 • **Presencia Digital & Consultoría IT:** SEO técnico, Google Reviews y diagnóstico antes de invertir.`,
 
   consulting: `¡Solicitar tu diagnóstico gratuito es muy sencillo!
 Puedes completar el formulario formal al final de la página principal para recibir respuesta en tu correo, o escribirnos directamente vía WhatsApp al +58 424-6676099.`,
 
   portfolio: `Algunos de nuestros proyectos reales en producción:
-• **Florida Quality Roof Solution:** Galería sincronizada con ~1,500 proyectos de CompanyCam, doble filtro (PHP heurístico + Google Gemini) e integración con GoHighLevel CRM.
-• **My Steps App & Landing (Inleonca):** Cálculo clínico de piezas protésicas + generación de imagen y video con IA del paciente caminando con su prótesis.
-• **Iglesia Comunidad de Fe Nuevo Amanecer:** Detección automática del próximo servicio y grabador de audio MP3 progresivo a prueba de cortes eléctricos.
+• **Florida Quality Roof Solution:** Sitio corporativo con integración a CRM y sincronización automática de proyectos validada con IA.
+• **My Steps App & Landing:** Aplicación médica de preselección protésica con simulación visual y animación mediante IA.
+• **Iglesia Comunidad de Fe Nuevo Amanecer:** Portal dinámico de servicios con grabación de audio progresiva con respaldo continuo.
 • **RZ Agentes Aduanales:** Portal corporativo con Google Reviews sincronizados y contacto formal por correo.
-• **DNA Roofing LLC:** Sitio corporativo en producción estable durante años.`,
+• **DNA Roofing LLC:** Sitio corporativo en producción estable.
+• **Inleonca:** Solución empresarial personalizada.`,
 
   values: `En **Cordero y León, C.A. (CYL)** actuamos bajo principios de compromiso, lealtad, fidelidad, excelencia y sinceridad.
 Nuestro propósito es honrar a Dios en la tierra y generar recursos para apoyar la obra de la iglesia y el emprendimiento de la congregación (Colosenses 3:23-24).`

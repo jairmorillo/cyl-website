@@ -8,32 +8,32 @@ const projects = [
   {
     title: 'Florida Quality Roof Solution',
     category: 'Construcción & Integraciones / Florida, USA',
-    metric: 'CompanyCam + Gemini + HighLevel',
-    description: 'Rediseño completo con galería sincronizada a ~1,500 proyectos de CompanyCam mediante doble filtro (heurística en PHP + validación con Google Gemini para evitar publicar facturas o documentos privados) e integración de leads con GoHighLevel CRM.',
+    metric: 'CRM + Sincronización con IA',
+    description: 'Sitio web corporativo conectado con CRM comercial y sincronización automática de proyectos, utilizando filtros inteligentes e IA para validar imágenes y proteger documentos internos.',
     image: '/projects/fqroofs.com.png',
     url: 'https://fqroofs.com/'
   },
   {
-    title: 'My Steps App (Inleonca)',
+    title: 'My Steps App',
     category: 'MedTech & IA Generativa',
-    metric: 'Cálculo Clínico + IA Foto/Video',
-    description: 'Aplicación médica que calcula y preselecciona componentes protésicos según tipo de amputación, peso, altura y movilidad, integrando IA generativa para que el paciente se vea en imagen y video caminando con su prótesis.',
+    metric: 'Simulación Protésica + IA',
+    description: 'Aplicación médica que calcula y preselecciona componentes protésicos según el perfil del paciente, integrando IA generativa para visualizar imágenes y animaciones de uso real.',
     image: '/projects/my-steps-app.png',
     url: 'https://app.mysteps-app.com/'
   },
   {
-    title: 'My Steps Landing (Inleonca)',
+    title: 'My Steps Landing Page',
     category: 'MedTech / Ecosistema Digital',
     metric: 'Portal de Producto',
-    description: 'Landing page diseñada para presentar el ecosistema My Steps de Inleonca, explicando el flujo de preselección y simulación protésica para clínicas, especialistas y pacientes.',
+    description: 'Landing page diseñada para presentar el ecosistema My Steps, explicando el proceso de simulación protésica y facilitando el contacto de clínicas, especialistas y pacientes.',
     image: '/projects/my-steps-landing.png',
     url: 'https://mysteps-app.com/'
   },
   {
     title: 'Iglesia Comunidad de Fe Nuevo Amanecer',
     category: 'Portal Institucional / Ingeniería Real',
-    metric: 'Audio MP3 Antiapagones',
-    description: 'Plataforma institucional que detecta fecha y hora del navegador para mostrar el servicio más cercano e incluye un grabador de audio MP3 progresivo en Chrome que resguarda la grabación incluso ante cortes eléctricos.',
+    metric: 'Portal Dinámico + Audio',
+    description: 'Plataforma institucional que destaca automáticamente el próximo servicio según fecha y hora e incorpora grabación de audio progresiva con respaldo continuo ante interrupciones.',
     image: '/projects/icfna.com.png',
     url: 'https://icfna.com/'
   },
@@ -41,7 +41,7 @@ const projects = [
     title: 'RZ Agentes Aduanales & Tributarios',
     category: 'Comercio Exterior & Legal B2B',
     metric: 'Google Reviews + Web B2B',
-    description: 'Portal corporativo para consultoría aduanera y tributaria con sincronización automática de reseñas reales de Google y formulario de contacto formal conectado al correo institucional.',
+    description: 'Portal corporativo para consultoría aduanera y tributaria con integración automática de reseñas de Google y formulario formal conectado al correo institucional.',
     image: '/projects/Rz-logistica-y-aduanera.png',
     url: 'https://rzaduaneraytributaria.com/'
   },
@@ -49,7 +49,7 @@ const projects = [
     title: 'DNA Roofing LLC',
     category: 'Servicios Industriales / Florida, USA',
     metric: 'Producción Estable',
-    description: 'Sitio web corporativo en operación continua durante años para presentación de servicios de techado comercial, portafolio de obras y recepción directa de solicitudes de inspección.',
+    description: 'Sitio web corporativo en operación continua para presentación de servicios de techado comercial, portafolio de obras y recepción directa de solicitudes.',
     image: '/projects/dna-roofing.png',
     url: 'https://dnaroofingfl.com/'
   }

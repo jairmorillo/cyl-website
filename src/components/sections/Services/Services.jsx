@@ -44,7 +44,7 @@ const Services = () => {
             </div>
             <h3>Automatización e Integraciones</h3>
             <p>
-              Conectamos tu sitio web, CRM (GoHighLevel, Zoho), plataformas operativas como CompanyCam, correos y APIs para eliminar carga manual repetitiva y evitar fugas de información.
+              Conectamos tu sitio web, CRM, plataformas operativas, correos y APIs para eliminar carga manual repetitiva y evitar fugas de información.
             </p>
             <a href="#contact" className={styles.link}>
               Evaluar un proceso <span className="material-symbols-outlined">arrow_forward</span>
@@ -69,7 +69,7 @@ const Services = () => {
             </div>
             <h3>IA Aplicada con Criterio</h3>
             <p>
-              Validación automática de imágenes y documentos con Gemini, asistentes conversacionales y generación visual integrada sin desperdiciar presupuesto en llamadas innecesarias.
+              Validación inteligente de imágenes y documentos con IA, asistentes virtuales y flujos generativos integrados sin desperdiciar presupuesto en procesos innecesarios.
             </p>
           </div>
 
