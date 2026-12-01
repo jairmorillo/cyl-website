@@ -74,7 +74,7 @@ const AboutUs = () => {
             </p>
 
             <blockquote className={styles.bibleQuote}>
-              <span className="material-symbols-outlinedQuote">format_quote</span>
+              <span className="material-symbols-outlined">format_quote</span>
               <p>
                 "Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres; sabiendo que del Señor recibiréis la recompensa de la herencia, porque a Cristo el Señor servís."
               </p>

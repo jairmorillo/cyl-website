@@ -61,30 +61,30 @@ const Hero = () => {
         <div className={styles.heroContent}>
           <div className={`${styles.badge} badge-anim`}>
             <span className="material-symbols-outlined">rocket_launch</span>
-            Consultoría Estratégica B2B
+            Ingeniería, Automatización e IA Aplicada
           </div>
           
           <h1 className={styles.title}>
-            {splitText("Desbloquea el ")}
+            {splitText("Tecnología que ")}
             <br />
-            {splitText("Máximo Potencial", true)}
+            {splitText("Ordena y Escala", true)}
             <br />
-            {splitText("de tu Empresa")}
+            {splitText("tu Negocio")}
           </h1>
           
           <p className={`${styles.subtitle} desc-anim`}>
-            Soluciones tecnológicas y estratégicas diseñadas para escalar operaciones, optimizar procesos y multiplicar resultados con precisión institucional.
+            Desarrollamos plataformas web, conectamos tus herramientas y aplicamos inteligencia artificial solo donde realmente aporta valor medible.
           </p>
           
           <div className={styles.actions}>
             <div className="btn-anim">
               <Button variant="primary" onClick={() => window.location.href='#contact'}>
-                Agenda una consultoría gratuita
+                Solicitar diagnóstico gratuito
               </Button>
             </div>
             <div className="btn-anim">
-              <Button variant="glass" onClick={() => window.location.href='#services'} className={styles.glassBtnDark}>
-                Explorar Servicios
+              <Button variant="glass" onClick={() => window.location.href='#portafolio'} className={styles.glassBtnDark}>
+                Ver casos reales
               </Button>
             </div>
           </div>

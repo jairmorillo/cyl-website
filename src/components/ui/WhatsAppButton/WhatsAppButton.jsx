@@ -14,7 +14,7 @@ const WhatsAppButton = () => {
       className={styles.whatsappFloat}
       aria-label="Contactar por WhatsApp"
     >
-      <span className={styles.tooltip}>¿Hablamoss por WhatsApp?</span>
+      <span className={styles.tooltip}>¿Hablamos por WhatsApp?</span>
       <svg
         className={styles.whatsappIcon}
         viewBox="0 0 32 32"

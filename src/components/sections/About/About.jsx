@@ -7,12 +7,12 @@ const About = () => {
       <div className={styles.topGradient}></div>
       <div className={`container ${styles.aboutContainer}`}>
         <div className={`${styles.textContent} reveal-left`}>
-          <h2 className={styles.title}>Precisión y Transparencia</h2>
+          <h2 className={styles.title}>Criterio Técnico y Transparencia</h2>
           <p className={styles.lead}>
-            Entendemos que el crecimiento sostenible no es accidental. Nace de la intersección entre datos precisos, tecnología innovadora y una estrategia implacable.
+            No vendemos tecnología de moda ni sistemas que tu operación no necesita. Combinamos ingeniería de software, integraciones reales y automatización con propósito.
           </p>
           <p className={styles.description}>
-            Nuestro propósito es claro: colaborar contigo para transformar la complejidad operativa en ventaja competitiva. Actuamos como una extensión de tu equipo directivo, aportando claridad donde hay incertidumbre.
+            Trabajamos como tu aliado técnico directo: analizamos tus flujos de trabajo y te decimos con honestidad cuándo una integración sencilla resuelve el problema y cuándo sí vale la pena incorporar inteligencia artificial.
           </p>
         </div>
         
@@ -21,19 +21,19 @@ const About = () => {
             <div className={styles.cardIcon}>
               <span className="material-symbols-outlined">handshake</span>
             </div>
-            <h3>Nuestra Filosofía</h3>
+            <h3>Cómo Trabajamos</h3>
             <ul className={styles.list}>
               <li>
                 <span className="material-symbols-outlined">check_circle</span>
-                <span>Estrategias basadas en datos concretos.</span>
+                <span>Primero ordenamos el proceso, después automatizamos.</span>
               </li>
               <li>
                 <span className="material-symbols-outlined">check_circle</span>
-                <span>Ejecución tecnológica impecable.</span>
+                <span>Reglas exactas para tu negocio e IA donde multiplica valor.</span>
               </li>
               <li>
                 <span className="material-symbols-outlined">check_circle</span>
-                <span>Alineación total con tus objetivos de negocio.</span>
+                <span>Soluciones en producción, mantenibles y sin costos ocultos.</span>
               </li>
             </ul>
           </div>

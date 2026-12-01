@@ -12,8 +12,8 @@ import { useSEO } from '../../hooks/useSEO';
 
 const Home = () => {
   useSEO({
-    title: 'CYL | Consultoría Tecnológica y Automatización para Empresas',
-    description: 'Impulsa el crecimiento de tu empresa con CYL: automatización de procesos, desarrollo de software a medida, marketing digital y consultoría tecnológica. Solicita tu sesión de consultoría gratuita.',
+    title: 'CYL | Tecnología, Automatización e IA Aplicada para Empresas',
+    description: 'Cordero y León, C.A. (CYL): desarrollo web a medida, integraciones entre plataformas, automatización de procesos e inteligencia artificial aplicada con criterio real.',
   });
 
   useAnimations();

@@ -42,12 +42,12 @@ const Services = () => {
             <div className={styles.iconWrapper}>
               <span className="material-symbols-outlined">memory</span>
             </div>
-            <h3>Automatización de Procesos</h3>
+            <h3>Automatización e Integraciones</h3>
             <p>
-              Reducimos la fricción operativa mediante la integración de sistemas inteligentes. Eliminamos tareas repetitivas para que tu equipo se concentre en actividades de alto valor.
+              Conectamos tu sitio web, CRM (GoHighLevel, Zoho), plataformas operativas como CompanyCam, correos y APIs para eliminar carga manual repetitiva y evitar fugas de información.
             </p>
             <a href="#contact" className={styles.link}>
-              Conocer más <span className="material-symbols-outlined">arrow_forward</span>
+              Evaluar un proceso <span className="material-symbols-outlined">arrow_forward</span>
             </a>
           </div>
 
@@ -56,31 +56,31 @@ const Services = () => {
             <div className={styles.iconWrapper}>
               <span className="material-symbols-outlined">devices</span>
             </div>
-            <h3>Desarrollo de Productos</h3>
+            <h3>Desarrollo Web y Aplicaciones</h3>
             <p>
-              Construimos plataformas Web, Landing Pages y Apps nativas con arquitecturas escalables y diseño centrado en el usuario (B2B/B2C).
+              Construimos sitios corporativos, portales de conversión y aplicaciones web a medida rápidas, seguras y pensadas para operar en condiciones reales.
             </p>
           </div>
 
           {/* Small Card 2 */}
           <div className={`${styles.card} service-card`}>
             <div className={styles.iconWrapper}>
-              <span className="material-symbols-outlined">trending_up</span>
+              <span className="material-symbols-outlined">auto_awesome</span>
             </div>
-            <h3>Estrategias de Marketing</h3>
+            <h3>IA Aplicada con Criterio</h3>
             <p>
-              Posicionamiento corporativo y embudos de conversión precisos para maximizar la captación de leads cualificados en mercados competitivos.
+              Validación automática de imágenes y documentos con Gemini, asistentes conversacionales y generación visual integrada sin desperdiciar presupuesto en llamadas innecesarias.
             </p>
           </div>
 
           {/* Small Card 3 */}
           <div className={`${styles.card} service-card`}>
             <div className={styles.iconWrapper}>
-              <span className="material-symbols-outlined">group</span>
+              <span className="material-symbols-outlined">trending_up</span>
             </div>
-            <h3>Capacitación de Personal</h3>
+            <h3>Presencia Digital y Captación</h3>
             <p>
-              Programas de upskilling tecnológico y metodologías ágiles para empoderar a tu fuerza laboral frente a los retos digitales.
+              Optimización SEO técnico, integración de Google Reviews, analítica y formularios formales para convertir visitas en oportunidades comerciales reales.
             </p>
           </div>
 
@@ -89,8 +89,8 @@ const Services = () => {
             <div className={styles.iconWrapperDark}>
               <span className="material-symbols-outlined">support_agent</span>
             </div>
-            <h3>Consultoría Tecnológica</h3>
-            <p>Auditoría IT y roadmap estratégico.</p>
+            <h3>Consultoría y Diagnóstico IT</h3>
+            <p>Te ayudamos a decidir qué construir, qué integrar y dónde NO necesitas gastar.</p>
           </div>
         </div>
       </div>
